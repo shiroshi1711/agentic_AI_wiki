@@ -94,7 +94,7 @@ Set these in `.env`:
 |---|---|---|---|
 | `TELEGRAM_BOT_TOKEN` | yes | – | Token from @BotFather |
 | `ALLOWED_TELEGRAM_USER_ID` | yes | – | The only Telegram user allowed to use the bot |
-| `VAULT_PATH` | yes | `~/your_obsidian_vault` | Folder of your Obsidian vault |
+| `VAULT_PATH` | yes | `~/my_obsidian_vault` | Folder of your Obsidian vault |
 | `LLM_MODEL` | no | `qwen3:4b` | Ollama model for chatting and writing |
 | `EMBEDDING_MODEL` | no | `nomic-embed-text` | Ollama model for meaning search |
 | `OLLAMA_URL` | no | `http://127.0.0.1:11434` | Where Ollama is running |

@@ -66,10 +66,6 @@ async def keep_typing(message: Message):
         task.cancel()
 
 
-# ---------------------------------------------------------------------------
-# Approval flow: Ella PROPOSES, you decide.
-# ---------------------------------------------------------------------------
-
 async def send_pending_proposals(
     message: Message,
     chat_id: int,

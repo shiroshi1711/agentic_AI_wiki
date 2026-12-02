@@ -139,8 +139,3 @@ Plain messages go to Ella, who decides which tools to use. There are also comman
 - Built for **one user** and one vault.
 - The character graph expects character notes in `Story Building/Characters/` and matches characters by their full name.
 - Chapter drafting on a laptop can take several minutes.
-
-
-## Author
-
-Novia F Malia
